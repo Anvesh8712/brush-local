@@ -1,0 +1,203 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		00000000000000000000001F /* BrushLocalApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000015 /* BrushLocalApp.swift */; };
+		000000000000000000000020 /* BrushSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000016 /* BrushSession.swift */; };
+		000000000000000000000021 /* HumConnection.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000017 /* HumConnection.swift */; };
+		000000000000000000000022 /* HumGuidance.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000018 /* HumGuidance.swift */; };
+		000000000000000000000023 /* GuidedBrushing.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000019 /* GuidedBrushing.swift */; };
+		000000000000000000000024 /* GuideAssets in Resources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000001A /* GuideAssets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		000000000000000000000006 /* BrushLocal.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; path = BrushLocal.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		000000000000000000000015 /* BrushLocalApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrushLocalApp.swift; sourceTree = "<group>"; };
+		000000000000000000000016 /* BrushSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrushSession.swift; sourceTree = "<group>"; };
+		000000000000000000000017 /* HumConnection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HumConnection.swift; sourceTree = "<group>"; };
+		000000000000000000000018 /* HumGuidance.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HumGuidance.swift; sourceTree = "<group>"; };
+		000000000000000000000019 /* GuidedBrushing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GuidedBrushing.swift; sourceTree = "<group>"; };
+		00000000000000000000001A /* GuideAssets */ = {isa = PBXFileReference; lastKnownFileType = folder; path = GuideAssets; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		000000000000000000000002 = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000003 /* BrushLocal */,
+				000000000000000000000004 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		000000000000000000000003 /* BrushLocal */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000015 /* BrushLocalApp.swift */,
+				000000000000000000000016 /* BrushSession.swift */,
+				000000000000000000000017 /* HumConnection.swift */,
+				00000000000000000000001A /* GuideAssets */,
+				000000000000000000000019 /* GuidedBrushing.swift */,
+				000000000000000000000018 /* HumGuidance.swift */,
+			);
+			path = BrushLocal;
+			sourceTree = "<group>";
+		};
+		000000000000000000000004 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000006 /* BrushLocal.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		000000000000000000000005 /* BrushLocal */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 00000000000000000000000B /* Build configuration list for PBXNativeTarget "BrushLocal" */;
+			buildPhases = (
+				000000000000000000000007 /* Sources */,
+				000000000000000000000008 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BrushLocal;
+			productName = BrushLocal;
+			productReference = 000000000000000000000006 /* BrushLocal.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		000000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+			};
+			buildConfigurationList = 00000000000000000000000A /* Build configuration list for PBXProject "BrushLocal" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 000000000000000000000002;
+			productRefGroup = 000000000000000000000004 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				000000000000000000000005 /* BrushLocal */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+        000000000000000000000008 /* Resources */ = {
+            isa = PBXResourcesBuildPhase;
+            buildActionMask = 2147483647;
+            files = (000000000000000000000024 /* GuideAssets in Resources */,);
+            runOnlyForDeploymentPostprocessing = 0;
+        };
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		000000000000000000000007 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				00000000000000000000001F /* BrushLocalApp.swift in Sources */,
+				000000000000000000000020 /* BrushSession.swift in Sources */,
+				000000000000000000000021 /* HumConnection.swift in Sources */,
+				000000000000000000000023 /* GuidedBrushing.swift in Sources */,
+				000000000000000000000022 /* HumGuidance.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		00000000000000000000000C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		00000000000000000000000D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		00000000000000000000000E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 7H6Y9T82TU;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Brush Local";
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "Connect to your Hum Electric toothbrush and record brushing locally.";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = org.brushlocal.personal;
+				PRODUCT_NAME = BrushLocal;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		00000000000000000000000F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 7H6Y9T82TU;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Brush Local";
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "Connect to your Hum Electric toothbrush and record brushing locally.";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = org.brushlocal.personal;
+				PRODUCT_NAME = BrushLocal;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		00000000000000000000000A /* Build configuration list for PBXProject "BrushLocal" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				00000000000000000000000C /* Debug */,
+				00000000000000000000000D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		00000000000000000000000B /* Build configuration list for PBXNativeTarget "BrushLocal" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				00000000000000000000000E /* Debug */,
+				00000000000000000000000F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 000000000000000000000001 /* Project object */;
+}

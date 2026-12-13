@@ -1,0 +1,10 @@
+.DS_Store
+DerivedData/
+.build/
+xcuserdata/
+*.xcuserstate
+*.ipa
+*.xcarchive
+*.apk
+*.xapk
+*.log
